@@ -1,0 +1,21 @@
+* {
+    margin:"0";
+    padding:"0";
+}
+.body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: black;
+    color: black;
+}
+.navbar{
+display: flex;
+height: 15px;
+width:20px;
+background-color: white;
+color:black;
+}
+.navbar ul li {
+ display: flex;
+ text-decoration:none;
+
+}

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+.body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: black;
+    color: black;
+    flex-direction: column;
+    display: flex;
+}
+ main {
+    flex: 1;
+ }
+header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e5e7eb;
+    }
+.navbar{
+display: flex;
+align-items: center;
+height: 60px;
+width: 100%;
+justify-content: center;
+background-color: black;
+color:white;
+}
+.navbar ul{
+ display: flex;
+ list-style:none;
+ gap: 20px;
+ border-radius:100%;
+
+}
+.navbar ul a {
+display: flex;
+text-decoration:none;
+
+}
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    color: greenyellow;
+}
+.hero {
+    align-items: center;
+    justify-content: space-between;
+    background:url(https://images.unsplash.com/photo-1517842645767-c639042777db) center/cover;
+     padding: 120px 80px;
+      color: #fff;
+      text-align: center;
+}
+p {
+    color:black
+}
+h1 {
+    color: green;
+    
+}
+
+.btn {
+background-color: greenyellow;
+border-color: none;
+padding: 15px 20px;
+text-align: center;
+text-decoration: none;
+display:inline-block;
+font-size: 16px;
+cursor: pointer;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding:40px;
+    gap: 24px;
+
+}
+.card {
+    
+    
+    padding: 32px 24px;
+    background: #fff;
+    box-shadow: 0px 12px 24px rgba(0,0, 0, 0.5);
+}
+.card :hover {
+    transform:translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+}
+
+ .card h4 {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+     @media (max-width: 1024px) {
+       .hero, footer { padding: 40px; }
+      .cards { grid-template-columns: repeat(2, 1fr); }
+   
+    }
+
+     @media (max-width: 600px) {
+      .cards { grid-template-columns: 1fr; }
+      .hero h1 { font-size: 36px; }
+ }
+
+img {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 5px;
+  width: 150px;
+}
+
+img:hover {
+  box-shadow: 0 0 2px 1px rgba(0, 140, 186, 0.5);
+}
+
+
+ footer {
+background: #020617;
+      color: #94a3b8;
+      padding: 40px 80px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+ }
+
+
+    </style>
+</head>
+<body>
+    <main>
+    <div class="navbar">
+    <nav>
+     <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+     </ul>
+    </nav>
+</div>
+<div class="hero">
+        <h1>Welcome to my website</h1>
+        <p>This Website is Completly made with Html and Css<br>This is my own creation</p>
+         <div class="btn">SignIn</div>
+        </div>
+        <div class="cards">
+            <div class="card">
+        <h4>Web Design</h4>
+        <p>Modern responsive websites.</p>
+        
+    </div>
+        <div class="card">
+            <h4>Graphic Design</h4>
+            <p>I do Photoshop Illustrator and after effect works</p>
+        </div>
+        <div class="card">
+            <h4>Mobile Photography</h4>
+            <p>I click stunning and amaizing shots of nature</p>
+        </div>
+        </div>
+        <div class="content-box">
+            <img src="vecteezy_mobile-smartphone-new-shiny-mobile-cell-phone-modern_17101065.jpg" alt="side image">
+            <h1>This is the stunning website ever made</h1>
+            <p>loren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsumloren Ipsum</p>
+        </div>
+        </main>
+        </main>
+        <footer>
+            <div>Mashrik Corporation</div>
+            <div> All right reserves</div>
+        </footer>
+        
+    </body>
+</body>
+</html>
